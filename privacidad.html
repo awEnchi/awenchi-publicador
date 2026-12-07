@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWENCHI Publicador: Política de privacidad</title>
+<meta name="claude:search" content="Política de privacidad de AWENCHI Publicador, una herramienta de escritorio personal que publica vídeos cortos propios en TikTok, Instagram y YouTube. Documento legal sobrio en una columna, con secciones sobre qué datos se usan, dónde se guardan y cómo revocar el acceso.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, calma, legible; un memo bien compuesto.
+   IDEA: hoja legal impresa con cabecera de color.
+   PICTURE: bloque resumen con los tres compromisos clave.
+   COLOUR and TYPE: blanco y tinta casi negra, morado #6c2bd9 de la marca solo en cabecera y enlaces; Figtree.
+   LAYOUT: una columna de 68ch, índice de secciones, pie con contacto. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121016);--ink:light-dark(#17151c,#ece9f3);--mut:light-dark(#5b5866,#a8a3b5);--ac:light-dark(#6c2bd9,#b794ff);--line:light-dark(#e6e3ec,#2a2632);--box:light-dark(#f6f3fc,#1c1824)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+header{background:#6c2bd9;color:#fff;padding:clamp(28px,5vw,56px) max(5vw,16px)}
+header .in,main{max-width:68ch;margin:0 auto}
+.marca{font-weight:800;letter-spacing:.02em;opacity:.9;font-size:15px}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.05;margin:.3em 0 .2em;text-wrap:balance;font-weight:800}
+header p{margin:0;opacity:.9}
+main{padding:clamp(24px,4vw,48px) max(5vw,16px) 64px}
+.res{background:var(--box);border:1px solid var(--line);border-radius:10px;padding:18px 22px;margin:0 0 28px}
+.res ul{margin:.4em 0 0;padding-left:1.2em}
+nav.scroll{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 24px;font-size:15px}
+a{color:var(--ac)}
+h2{font-size:22px;line-height:1.2;margin:1.8em 0 .4em;font-weight:800}
+.pie{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--mut);font-size:15px}
+</style>
+</head>
+<body>
+<header><div class="in">
+<div class="marca">AWENCHI Publicador</div>
+<h1>Política de privacidad</h1>
+<p>Vigente desde el 7 de diciembre de 2026.</p>
+</div></header>
+<main>
+<div class="res">
+<b>En resumen</b>
+<ul>
+<li>Es una herramienta personal: solo la usa la persona titular del canal awenchi para publicar sus propios vídeos en sus propias cuentas.</li>
+<li>No recoge datos de otras personas, no muestra publicidad y no vende ni comparte datos con nadie.</li>
+<li>Los permisos se guardan cifrados en su propio ordenador y pueden revocarse en cualquier momento.</li>
+</ul>
+</div>
+<nav class="scroll" aria-label="Secciones">
+<a href="#que-es">Qué es</a><a href="#datos">Datos</a><a href="#uso">Uso</a><a href="#almacen">Almacenamiento</a><a href="#terceros">Terceros</a><a href="#revocar">Revocar</a><a href="#contacto">Contacto</a>
+</nav>
+
+<h2 id="que-es">1. Qué es AWENCHI Publicador</h2>
+<p>AWENCHI Publicador es un programa de escritorio que funciona en el ordenador de la persona titular del canal awenchi. Recorta momentos de sus propias transmisiones, genera vídeos verticales con subtítulos y los publica en sus cuentas de TikTok, Instagram y YouTube a la hora programada. No es un servicio abierto al público ni tiene usuarios registrados aparte de su titular.</p>
+
+<h2 id="datos">2. Qué datos se usan</h2>
+<p>Al autorizar la herramienta en cada plataforma se usan únicamente:</p>
+<ul>
+<li><b>TikTok:</b> información básica del perfil (identificador abierto, nombre de usuario, nombre visible y avatar), las opciones de publicación de la cuenta y el permiso para publicar vídeos (<i>user.info.basic</i>, <i>video.publish</i>).</li>
+<li><b>Instagram:</b> el identificador y el nombre de usuario de la cuenta profesional y el permiso para publicar Reels.</li>
+<li><b>YouTube:</b> el permiso para subir vídeos al propio canal.</li>
+</ul>
+<p>Los vídeos y textos que se publican son contenido propio de la persona titular. La herramienta no lee mensajes, seguidores, comentarios ni datos de otras personas.</p>
+
+<h2 id="uso">3. Para qué se usan</h2>
+<p>Solo para comprobar que se publica en la cuenta correcta y para subir y publicar los vídeos. No se usan para publicidad, perfiles de usuario, análisis de terceros ni ningún otro fin.</p>
+
+<h2 id="almacen">4. Dónde se guardan</h2>
+<p>Los permisos de acceso (tokens) se guardan cifrados con la protección de datos de Windows en el ordenador de la persona titular y nunca se suben a servidores propios ni a servicios de almacenamiento en la nube. El registro de publicaciones (qué vídeo se publicó, cuándo y su enlace) se guarda en una base de datos local en ese mismo ordenador.</p>
+
+<h2 id="terceros">5. Compartición con terceros</h2>
+<p>No se venden, alquilan ni ceden datos. La única comunicación es con las propias plataformas (TikTok, Meta/Instagram y Google/YouTube) a través de sus API oficiales, para hacer las publicaciones. Cada plataforma trata esos datos según su propia política de privacidad.</p>
+
+<h2 id="revocar">6. Cómo revocar el acceso</h2>
+<p>El acceso puede retirarse en cualquier momento desde los ajustes de cada plataforma (en TikTok: Ajustes y privacidad → Seguridad → Aplicaciones y servicios con permiso). Al revocarlo, la herramienta deja de poder publicar y los tokens guardados pierden validez; también se borran del ordenador al desinstalar la herramienta.</p>
+
+<h2 id="cambios">7. Cambios</h2>
+<p>Si esta política cambia, se actualizará esta página y su fecha de vigencia.</p>
+
+<h2 id="contacto">8. Contacto</h2>
+<p>Para cualquier consulta sobre esta política, escribe un mensaje directo a <a href="https://www.instagram.com/awenchi_/">@awenchi_ en Instagram</a>.</p>
+
+<p class="pie">Consulta también los <b>Términos de servicio</b> de AWENCHI Publicador.</p>
+</main>
+</body>
+</html>
